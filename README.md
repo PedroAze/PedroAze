@@ -43,6 +43,5 @@ Atualmente em transição de stack, estudando **C#/.NET** — um caminho natural
 ## 📌 Projetos em destaque
 
 - [**xadrez-console**](https://github.com/PedroAze/xadrez-console) — jogo de xadrez completo em C# (console), com todas as regras (roque, en passant, promoção, xeque-mate). Refatorado aplicando Clean Code (SRP, sem duplicação, sem comentários-muleta) e coberto por 22 testes xUnit — o processo de escrever os testes revelou e corrigiu dois bugs reais do código original. README explica as decisões de arquitetura.
-- [**todo-list-persistencia-local**](https://github.com/PedroAze/todo-list-persistencia-local) — lista de tarefas em JavaScript puro com persistência via `localStorage`, foco em manipulação do DOM e eventos.
 
 *Mais projetos em C#/.NET a caminho conforme avanço pra Web API/ASP.NET Core.*
