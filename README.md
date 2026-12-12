@@ -18,10 +18,9 @@ Analista de Sistemas com quase 7 anos de experiência na **Minerva Foods**, atua
 
 Trabalho principalmente com **Delphi** e **SQL Server**, desenvolvendo e mantendo rotinas de integração com sistemas de automação industrial e outras plataformas. Já atuei presencialmente em projetos de entrega na **Austrália** e no **Chile**, trabalhando diretamente com equipes locais em inglês.
 
-Atualmente em transição de stack, estudando **C#/.NET** — um caminho natural vindo do Delphi — com objetivo futuro de me aprofundar em **C/C++ e sistemas embarcados**.
+Atualmente em transição de stack, estudando **C#/.NET** — um caminho natural vindo do Delphi.
 
-- 🔭 Atualmente estudando: **C#/.NET**
-- 🌱 Próximo passo: **C/C++ para sistemas embarcados** (ESP32, STM32F4)
+- 🔭 Atualmente estudando: **ASP.NET Core Web API** (depois de concluir o curso de POO em C#)
 - 💼 Experiência com: Delphi, SQL Server, T-SQL, integração de sistemas
 - 🌎 Experiência internacional: projetos de entrega na Austrália e Chile
 - 📫 Contato: [LinkedIn](https://www.linkedin.com/in/pedro-souza-760051173/)
@@ -43,17 +42,7 @@ Atualmente em transição de stack, estudando **C#/.NET** — um caminho natural
 
 ## 📌 Projetos em destaque
 
-<!--
-Dica: fixe de 4 a 6 repositórios no seu perfil (botão "Customize your pins" na página inicial do GitHub).
-Assim que tiver projetos publicados, liste-os aqui, por exemplo:
+- [**xadrez-console**](https://github.com/PedroAze/xadrez-console) — jogo de xadrez completo em C# (console), com todas as regras (roque, en passant, promoção, xeque-mate). Refatorado aplicando Clean Code (SRP, sem duplicação, sem comentários-muleta) e coberto por 22 testes xUnit — o processo de escrever os testes revelou e corrigiu dois bugs reais do código original. README explica as decisões de arquitetura.
+- [**todo-list-persistencia-local**](https://github.com/PedroAze/todo-list-persistencia-local) — lista de tarefas em JavaScript puro com persistência via `localStorage`, foco em manipulação do DOM e eventos.
 
-- [nome-do-projeto](https://github.com/seu-usuario/nome-do-projeto) — breve descrição do que o projeto faz e por quê.
--->
-
-*Em construção — meus primeiros projetos em C#/.NET estão a caminho.*
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic-json?style=flat-square" alt="" style="display:none"/>
-</p>
+*Mais projetos em C#/.NET a caminho conforme avanço pra Web API/ASP.NET Core.*
